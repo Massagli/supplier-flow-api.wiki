@@ -74,10 +74,36 @@ Esse tipo de produto é importante porque centraliza os dados das contratações
 * RF13 – O sistema deve permitir o registro de mensagens ou justificativas em caso de recusa.
 * RF14 – O sistema deve manter o histórico completo de decisões e status das solicitações.
 
-**Requisitos não funcionais:**
+### Requisitos não funcionais:
+* RNF01 – O sistema deve possuir uma interface intuitiva e de fácil uso, permitindo que usuários e o time de facilities realizem suas ações sem necessidade de treinamento extensivo.
+* RNF02 – O sistema deve responder às principais ações do usuário (criação, envio, listagem e análise de solicitações) em até 2 segundos em condições normais de uso.
+* RNF03 – O carregamento da lista de solicitações deve ser otimizado para suportar grande volume de registros.
+* RNF04 – O sistema deve garantir autenticação e autorização dos usuários, controlando o acesso conforme o perfil (usuário solicitante ou facilities).
+* RNF05 – O sistema deve proteger dados sensíveis, como informações de fornecedores e valores financeiros, por meio de boas práticas de segurança.
+* RNF06 – O sistema deve estar disponível durante o horário comercial da empresa
 
 # Métricas de sucesso
+* **Tempo médio de análise das solicitações:**
+Mede o tempo entre o envio da solicitação pelo usuário e a decisão final do time de facilities. A redução desse tempo indica maior eficiência do processo.
 
-**O que esperamos:**
+* **Percentual de solicitações aprovadas dentro do budget:**
+Avalia quantas solicitações estão alinhadas ao budget disponível no momento do envio, indicando maturidade no planejamento financeiro das áreas.
 
-**MVP:**
+* **Quantidade de solicitações por área:**
+Permite identificar quais áreas geram maior volume de solicitações e apoiar análises de alocação de budget.
+
+* **Valor total solicitado vs. valor total aprovado:**
+Compara os valores pedidos com os efetivamente aprovados, ajudando no controle de gastos e na análise de exceções.
+
+* **Número de solicitações com pré-status de possível recusa por budget:**
+Indica a frequência de solicitações que ultrapassam o budget disponível, ajudando a identificar falhas de planejamento ou necessidade de ajuste orçamentário.
+
+* **Taxa de retrabalho nas solicitações:**
+Mede quantas solicitações precisam ser corrigidas ou reenviadas devido a informações incompletas ou incorretas.
+
+* **Adoção do sistema:**
+Percentual de solicitações realizadas pelo SupplierFlow em comparação com outros meios, indicando o nível de adesão da empresa à ferramenta.
+
+* **Satisfação dos usuários:**
+Pode ser medida por meio de feedbacks internos ou pesquisas rápidas após a conclusão das solicitações.
+
